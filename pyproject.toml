@@ -52,4 +52,5 @@ omit = [
     "config/asgi.py",
     "*/tests/*",
     "tests/*",
+    "conftest.py",
 ]
