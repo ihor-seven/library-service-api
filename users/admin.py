@@ -32,4 +32,3 @@ class UserAdmin(DefaultUserAdmin):
             {"classes": ("wide",), "fields": ("email", "password1", "password2")},
         ),
     )
-    
